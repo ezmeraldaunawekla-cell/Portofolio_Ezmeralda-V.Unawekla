@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ezmeralda V. Unawekla | Portofolio</title>
+  <meta name="description" content="Portofolio Ezmeralda V. Unawekla, mahasiswa S1 Informatika ITPLN." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <a href="#home" class="logo">Ezmeralda<span>.</span></a>
+    <nav>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Beranda</a></li>
+        <li><a href="#about">Profil</a></li>
+        <li><a href="#skills">Keahlian</a></li>
+        <li><a href="#education">Pendidikan</a></li>
+        <li><a href="#experience">Pengalaman</a></li>
+        <li><a href="#certs">Sertifikasi</a></li>
+        <li><a href="#contact">Kontak</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" id="themeToggle" aria-label="Ganti tema">🌙</button>
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="Buka menu">☰</button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="hero-content">
+      <p class="hero-hello">Halo, saya 🌸</p>
+      <h1>Ezmeralda <span class="grad">V. Unawekla</span></h1>
+      <h2 class="typing">Saya adalah <span id="typed"></span><span class="cursor">|</span></h2>
+      <p class="hero-desc">Mahasiswa S1 Informatika yang antusias di bidang IT, analitis, kreatif, dan berkomitmen menuntaskan setiap tanggung jawab.</p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn primary">Hubungi Saya</a>
+        <a href="#about" class="btn ghost">Kenali Saya</a>
+      </div>
+      <p class="location">📍 Cengkareng, Jakarta Barat</p>
+    </div>
+    <div class="hero-card">
+      <div class="avatar">EU</div>
+      <div class="hero-stats">
+        <div><strong data-count="2024">0</strong><span>Mulai di ITPLN</span></div>
+        <div><strong data-count="3">0</strong><span>Bahasa & Bidang Teknis</span></div>
+        <div><strong data-count="4">0</strong><span>Pelatihan & Sertifikasi</span></div>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <h3 class="section-title reveal">Profil</h3>
+      <div class="about-grid">
+        <p class="about-text reveal">
+          Saya adalah mahasiswa S1 Informatika yang antusias di bidang IT dengan dorongan kuat untuk terus mengembangkan wawasan serta keterampilan teknis maupun nonteknis. Terbiasa mengelola alur proyek, menjaga komunikasi dalam tim, dan menyesuaikan diri di lingkungan baru dengan manajemen waktu yang baik. Pola pikir analitis dan kreatif membantu saya mengurai masalah agar menghasilkan solusi yang tepat sasaran, didukung kemampuan beradaptasi cepat serta komitmen untuk menuntaskan setiap tanggung jawab.
+        </p>
+        <div class="chips reveal">
+          <span class="chip">🧠 Analitis</span>
+          <span class="chip">🎨 Kreatif</span>
+          <span class="chip">🤝 Kerja Tim</span>
+          <span class="chip">⏰ Manajemen Waktu</span>
+          <span class="chip">⚡ Adaptif</span>
+          <span class="chip">✅ Berkomitmen</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section alt" id="skills">
+      <h3 class="section-title reveal">Keahlian</h3>
+
+      <div class="tabs reveal">
+        <button class="tab active" data-tab="tech">Teknis</button>
+        <button class="tab" data-tab="software">Software</button>
+        <button class="tab" data-tab="lang">Bahasa</button>
+      </div>
+
+      <div class="tab-panel active" id="tech">
+        <div class="skill" data-level="90"><div class="skill-head"><span>Pemrograman (Python, Java, C++)</span><em>Mahir</em></div><div class="bar"><i></i></div></div>
+        <div class="skill" data-level="90"><div class="skill-head"><span>Pengembangan Web & Mobile</span><em>Mahir</em></div><div class="bar"><i></i></div></div>
+        <div class="skill" data-level="90"><div class="skill-head"><span>Basis Data (SQL & MySQL)</span><em>Mahir</em></div><div class="bar"><i></i></div></div>
+      </div>
+
+      <div class="tab-panel" id="software">
+        <div class="skill" data-level="90"><div class="skill-head"><span>Microsoft Office (Word, Excel, PowerPoint)</span><em>Mahir</em></div><div class="bar"><i></i></div></div>
+        <div class="skill" data-level="90"><div class="skill-head"><span>Google Workspace (Docs, Sheets, Slides, Drive)</span><em>Mahir</em></div><div class="bar"><i></i></div></div>
+        <div class="skill" data-level="90"><div class="skill-head"><span>Desain Canva</span><em>Mahir</em></div><div class="bar"><i></i></div></div>
+        <div class="skill" data-level="90"><div class="skill-head"><span>Visual Studio</span><em>Mahir</em></div><div class="bar"><i></i></div></div>
+        <div class="skill" data-level="65"><div class="skill-head"><span>CapCut</span><em>Menengah</em></div><div class="bar"><i></i></div></div>
+      </div>
+
+      <div class="tab-panel" id="lang">
+        <div class="skill" data-level="90"><div class="skill-head"><span>Bahasa Indonesia</span><em>Mahir</em></div><div class="bar"><i></i></div></div>
+        <div class="skill" data-level="90"><div class="skill-head"><span>Bahasa Inggris</span><em>Mahir</em></div><div class="bar"><i></i></div></div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section" id="education">
+      <h3 class="section-title reveal">Pendidikan</h3>
+      <div class="timeline">
+        <div class="t-item reveal">
+          <span class="t-date">2024 - Sekarang</span>
+          <h4>Institut Teknologi Perusahaan Listrik Negara (ITPLN)</h4>
+          <p>Jakarta Barat</p>
+          <p>Jurusan Teknik Informatika, Fakultas Telematika Energi</p>
+        </div>
+        <div class="t-item reveal">
+          <span class="t-date">2021 - 2024</span>
+          <h4>SMAK Citra Bangsa</h4>
+          <p>Kupang, Nusa Tenggara Timur</p>
+          <p>Jurusan MIPA</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section alt" id="experience">
+      <h3 class="section-title reveal">Pengalaman</h3>
+      <div class="cards">
+        <article class="card reveal">
+          <span class="t-date">2021 - 2024</span>
+          <h4>Model Perwakilan Sekolah & Provinsi NTT</h4>
+          <p>Dipercaya mewakili sekolah dan daerah (NTT) dalam ajang peragaan busana / kegiatan kebudayaan tingkat regional maupun nasional.</p>
+          <p>Berkoordinasi dengan tim penyelenggara, perancang busana, serta peserta lain dengan menjunjung tinggi kedisiplinan, kepercayaan diri, dan kerja sama tim.</p>
+        </article>
+        <article class="card reveal">
+          <span class="t-date">2026</span>
+          <h4>Kegiatan Kepanitiaan</h4>
+          <p>Panitia Musyawarah Besar | Staff Konsumsi</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section class="section" id="certs">
+      <h3 class="section-title reveal">Pelatihan & Sertifikasi</h3>
+      <div class="cert-grid">
+        <div class="cert reveal"><span>🏅</span><h4>LKMM</h4><p>Latihan Keterampilan Manajemen Mahasiswa</p><em>2024</em></div>
+        <div class="cert reveal"><span>🏅</span><h4>BEES ITPLN</h4><p>Basic English Education Standardization</p><em>2025</em></div>
+        <div class="cert reveal"><span>🏅</span><h4>International Guest Lecture</h4><p>AI & Machine Learning, ITPLN</p><em>2025</em></div>
+        <div class="cert reveal"><span>🏅</span><h4>Workshop AI For The Future</h4><p>Crafting Smart Chatbots For Your Digital Partner</p><em>2025</em></div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section alt" id="contact">
+      <h3 class="section-title reveal">Kontak</h3>
+      <div class="contact-wrap">
+        <div class="contact-info reveal">
+          <p>Tertarik berkolaborasi atau ingin berkenalan? Kirim pesan ya! 💌</p>
+          <p>📧 <a href="mailto:ezmeraldaunawekla@gmail.com">ezmeraldaunawekla@gmail.com</a></p>
+          <p>📍 Cengkareng, Jakarta Barat</p>
+        </div>
+        <form class="contact-form reveal" id="contactForm">
+          <input type="text" id="name" placeholder="Nama Anda" required />
+          <input type="email" id="email" placeholder="Email Anda" required />
+          <textarea id="message" rows="5" placeholder="Pesan Anda" required></textarea>
+          <button type="submit" class="btn primary">Kirim Pesan</button>
+          <p class="form-note" id="formNote"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Ezmeralda V. Unawekla. Dibuat dengan 💗</p>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Kembali ke atas">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
